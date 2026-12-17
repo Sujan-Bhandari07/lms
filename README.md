@@ -1,28 +1,16 @@
 <div align="center">
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
-  <defs>
-    <linearGradient id="ujyalo" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F59E0B"/>
-      <stop offset="100%" stop-color="#EA580C"/>
-    </linearGradient>
-  </defs>
-  <rect width="128" height="128" rx="30" fill="#172554"/>
-  <circle cx="64" cy="48" r="25" fill="url(#ujyalo)"/>
-  <path d="M64 12 V5 M64 91 V83 M28 48 H20 M108 48 H100 M38 22 L32 16 M90 22 L96 16"
-        stroke="#FDE68A" stroke-width="4" stroke-linecap="round"/>
-  <path d="M22 73 Q43 64 64 82 Q85 64 106 73 V94 Q85 86 64 101 Q43 86 22 94 Z"
-        fill="#FFFFFF"/>
-  <path d="M64 82 V101" stroke="#F59E0B" stroke-width="3" fill="none"/>
-</svg>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:EA580C,100:F59E0B&height=260&section=header&text=Ujyalo&fontSize=76&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Illuminate%20Your%20Learning.&descSize=20&descAlignY=58" alt="Ujyalo"/>
 
-# Ujyalo
+<a href="#-about">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=760&height=48&lines=Illuminate+Your+Learning.;AI-powered+LMS+%7C+Nx+Monorepo+%7C+Next.js+%7C+NestJS;Course+Discovery+%C2%B7+AI+Assistant+%C2%B7+Real-time+Chat" alt="Typing animation"/>
+</a>
 
-**Illuminate Your Learning.**
-
-An AI-powered Learning Management System built with an Nx monorepo, Next.js, and NestJS microservices.
+<br/>
 
 ![Status](https://img.shields.io/badge/status-ready-22C55E?style=for-the-badge)
+
+<br/>
 
 ![Nx](https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -40,9 +28,15 @@ An AI-powered Learning Management System built with an Nx monorepo, Next.js, and
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
 ![WebSockets](https://img.shields.io/badge/WebSockets-real--time-010101?style=flat-square)
 
-</div>
+<br/>
 
----
+[About](#-about) · [Features](#-features) · [Tech Stack](#-tech-stack) · [Architecture](#-architecture) · [Project Structure](#-project-structure) · [Getting Started](#-getting-started) · [Roadmap](#-roadmap)
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,50:EA580C,100:172554&height=3" alt="divider"/>
+
+</div>
 
 > [!NOTE]
 > ✅ **Ready.** Ujyalo is ready to use. Check the configuration section below before deploying, since some settings (such as the eSewa test mode and unpaid enrollment) are development-only.
@@ -172,7 +166,7 @@ ujyalo/
 ### Installation
 
 ```bash
-git clone https://github.com/Sujan-Bhandari07/lms.git
+git clone [https://github.com/Sujan-Bhandari07/lms.git](https://github.com/Sujan-Bhandari07/lms.git)
 cd ujyalo
 npm install
 ```
@@ -217,6 +211,8 @@ A license has not yet been specified for this project.
 
 <div align="center">
 
-**Ujyalo** · Illuminate Your Learning.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3800&pause=1400&color=F59E0B&center=true&vCenter=true&width=520&height=34&lines=Ujyalo+%C2%B7+Illuminate+Your+Learning.;Built+by+Sujan+Bhandari" alt="Footer"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:EA580C,100:F59E0B&height=120&section=footer" alt="Footer wave"/>
 
 </div>
