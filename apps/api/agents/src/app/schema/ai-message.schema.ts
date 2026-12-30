@@ -16,7 +16,7 @@ export class AiMessage {
   @Prop({ type: String, required: true, enum: ["user", "assistant"] })
   role!: "user" | "assistant";
 
-  @Prop({ type: String, required: true, maxlength: 16000 })
+  @Prop({ type: String, required: true, maxlength: 32000 })
   text!: string;
 
   createdAt!: Date;

@@ -10,11 +10,15 @@ export class MediaClient {
     this.client = instrumentRmqClient(this.client, 'media');
   }
 
-  upload(base64: string, folder = 'uploads'): Promise<UploadedImage> {
+  upload(
+    base64: string,
+    folder = 'uploads',
+    timeoutMs = 30000,
+  ): Promise<UploadedImage> {
     return firstValueFrom(
       this.client
         .send<UploadedImage>({ cmd: MEDIA_PATTERNS.UPLOAD }, { buffer: base64, folder })
-        .pipe(timeout(30000)),
+        .pipe(timeout(timeoutMs)),
     );
   }
 

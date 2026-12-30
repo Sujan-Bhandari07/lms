@@ -156,7 +156,7 @@ export class CourseCatalogController {
         ...data,
         title: photo.buffer.toString("base64"),
         tutor: { tutorid: profile._id, tutorname: profile.fullname },
-      }).pipe(timeout(15000)),
+      }).pipe(timeout(60000)),
     );
   }
 
@@ -219,7 +219,7 @@ export class CourseCatalogController {
         title: data.title,
         partdesc: data.partdesc,
         videourl: part.buffer.toString("base64"),
-      }).pipe(timeout(30000)),
+      }).pipe(timeout(360000)),
     );
   }
 

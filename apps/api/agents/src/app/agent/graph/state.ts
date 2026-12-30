@@ -1,20 +1,18 @@
-import {Annotation,MessagesAnnotation} from '@langchain/langgraph'
+import { Annotation, MessagesAnnotation } from "@langchain/langgraph";
 
-type A =  "general" | "tools" | "other" | "website";
+export type AgentRouteType = "general" | "tools" | "other" | "website" | "planner";
 
-
-type StateType = typeof state.State
 const state = Annotation.Root({
-    ...MessagesAnnotation.spec,
-    prompt:Annotation<string>(),
-    response:Annotation<string>(),
-    type:Annotation<A>()
+  ...MessagesAnnotation.spec,
+  prompt: Annotation<string>(),
+  response: Annotation<string>(),
+  type: Annotation<AgentRouteType>(),
+  provider: Annotation<string>(),
+  model: Annotation<string>(),
+  ragStatus: Annotation<"ok" | "empty" | "unavailable" | "skipped">(),
+  ragError: Annotation<string | undefined>(),
+  toolIterations: Annotation<number>(),
+});
 
-
-
-
-
-
-})
-
-export {state,StateType}
+export type StateType = typeof state.State;
+export { state };

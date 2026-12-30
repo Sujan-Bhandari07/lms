@@ -139,7 +139,7 @@ export class AppService {
         "Pls wait until the admin variify your course.",
       );
     }
-    const url = await this.media.upload(videourl, "courses");
+    const url = await this.media.upload(videourl, "courses", 300000);
     if (!url) {
       throw new InternalServerErrorException(
         "Something wen t wrong with cloudinary.",

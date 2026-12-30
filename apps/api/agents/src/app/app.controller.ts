@@ -35,4 +35,35 @@ export class AppController {
   ) {
     return this.appService.chat(data);
   }
+
+  @MessagePattern("agent.health")
+  health() {
+    return this.appService.getHealth();
+  }
+
+  @MessagePattern("agent.rag.indexText")
+  indexText(
+    @Payload()
+    data: {
+      text: string;
+      collection?: string;
+      metadata?: Record<string, string | number | boolean>;
+    },
+  ) {
+    return this.appService.indexRagText(data);
+  }
+
+  @MessagePattern("agent.rag.retrieve")
+  retrieve(
+    @Payload()
+    data: {
+      question: string;
+      collection?: string;
+      topK?: number;
+      minScore?: number;
+      filter?: Record<string, string | number | boolean>;
+    },
+  ) {
+    return this.appService.retrieveRagDocuments(data);
+  }
 }
